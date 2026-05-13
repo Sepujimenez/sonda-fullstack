@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SondaPM.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f7d92f816c076ae710d2c71de334841a1737271")]
 [assembly: System.Reflection.AssemblyProductAttribute("SondaPM.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SondaPM.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
