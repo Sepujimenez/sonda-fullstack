@@ -1,0 +1,6 @@
+@SondaPM.API_HostAddress = http://localhost:5183
+
+GET {{SondaPM.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
